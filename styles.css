@@ -14,6 +14,11 @@ h1, h2 {
 }
 
 
+.main-content {
+    max-width: 8in; /* US Letter sized */
+    margin: 0 auto;
+}
+
 /* give h2 a horizontal bar */
 h2 {
     overflow: hidden;
